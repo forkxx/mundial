@@ -1,7 +1,7 @@
 {
   "meta": 11000,
   "prazo": "2027-02-11",
-  "atualizado": "2026-11-27",
+  "atualizado": "2026-11-28",
   "custos": [
     {
       "nome": "Viagem",
@@ -21,6 +21,16 @@
     }
   ],
   "apoiadores": [
+    {
+      "nome": "Rafilkiss",
+      "data": "2026-11-27",
+      "valor": 50
+    },
+    {
+      "nome": "DeMoN (clesio182)",
+      "data": "2026-11-27",
+      "valor": 30
+    },
     {
       "nome": "Pedro J A S Rodrigues",
       "data": "2026-11-27",
