@@ -1,7 +1,7 @@
 {
   "meta": 11000,
   "prazo": "2027-02-11",
-  "atualizado": "2026-11-30",
+  "atualizado": "2026-12-01",
   "custos": [
     {
       "nome": "Viagem",
@@ -21,6 +21,24 @@
     }
   ],
   "apoiadores": [
+    {
+      "nome": "Abias Vicente dos Santos",
+      "data": "2026-11-30",
+      "valor": 150,
+      "percentual": 100
+    },
+    {
+      "nome": "Hercules Pires Figueiro",
+      "data": "2026-11-30",
+      "valor": 100,
+      "percentual": 100
+    },
+    {
+      "nome": "Bruno Barca Cesario",
+      "data": "2026-11-30",
+      "valor": 100,
+      "percentual": 100
+    },
     {
       "nome": "professorxP",
       "data": "2026-11-29",
