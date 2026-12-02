@@ -22,6 +22,12 @@
   ],
   "apoiadores": [
     {
+      "nome": "MediK",
+      "data": "2026-12-01",
+      "valor": 48.84,
+      "percentual": 100
+    },
+    {
       "nome": "dijeronymo",
       "data": "2026-12-01",
       "valor": 99
