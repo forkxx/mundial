@@ -1,7 +1,7 @@
 {
   "meta": 11000,
   "prazo": "2027-02-11",
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-02",
   "custos": [
     {
       "nome": "Viagem",
@@ -21,6 +21,31 @@
     }
   ],
   "apoiadores": [
+    {
+      "nome": "dijeronymo",
+      "data": "2026-12-01",
+      "valor": 99
+    },
+    {
+      "nome": "asdas",
+      "data": "2026-12-01",
+      "valor": 50
+    },
+    {
+      "nome": "Forkao rumo 1,2k",
+      "data": "2026-12-01",
+      "valor": 1
+    },
+    {
+      "nome": "Forkao rumo 1,2k",
+      "data": "2026-12-01",
+      "valor": 2
+    },
+    {
+      "nome": "andreyapyr8287",
+      "data": "2026-12-01",
+      "valor": 10
+    },
     {
       "nome": "Abias Vicente dos Santos",
       "data": "2026-11-30",
