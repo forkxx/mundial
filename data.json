@@ -1,7 +1,7 @@
 {
   "meta": 11000,
   "prazo": "2027-02-11",
-  "atualizado": "2026-12-02",
+  "atualizado": "2026-12-05",
   "custos": [
     {
       "nome": "Viagem",
@@ -21,6 +21,21 @@
     }
   ],
   "apoiadores": [
+    {
+      "nome": "Navi",
+      "data": "2026-12-05",
+      "valor": 80
+    },
+    {
+      "nome": "professorxP",
+      "data": "2026-12-05",
+      "valor": 20
+    },
+    {
+      "nome": "Gustavo Carvalho",
+      "data": "2026-12-05",
+      "valor": 50
+    },
     {
       "nome": "MediK",
       "data": "2026-12-01",
