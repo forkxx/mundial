@@ -1,7 +1,7 @@
 {
   "meta": 11000,
   "prazo": "2027-02-11",
-  "atualizado": "2026-12-05",
+  "atualizado": "2026-12-07",
   "custos": [
     {
       "nome": "Viagem",
@@ -21,6 +21,23 @@
     }
   ],
   "apoiadores": [
+    {
+      "nome": "Guilherme da Conceicao",
+      "data": "2026-12-06",
+      "valor": 50,
+      "percentual": 100
+    },
+    {
+      "nome": "Master",
+      "data": "2026-12-06",
+      "valor": 10
+    },
+    {
+      "nome": "Antonio Luiz Polverini Filho",
+      "data": "2026-12-06",
+      "valor": 100,
+      "percentual": 100
+    },
     {
       "nome": "Navi",
       "data": "2026-12-05",
