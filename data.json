@@ -1,7 +1,7 @@
 {
   "meta": 11000,
   "prazo": "2027-02-11",
-  "atualizado": "2026-12-07",
+  "atualizado": "2026-12-13",
   "custos": [
     {
       "nome": "Viagem",
@@ -21,6 +21,26 @@
     }
   ],
   "apoiadores": [
+    {
+      "nome": "ToMaCHOk",
+      "data": "2026-12-12",
+      "valor": 100
+    },
+    {
+      "nome": "Marco Antonio",
+      "data": "2026-12-12",
+      "valor": 50
+    },
+    {
+      "nome": "Pellizzari",
+      "data": "2026-12-12",
+      "valor": 50
+    },
+    {
+      "nome": "andreyapyr8287",
+      "data": "2026-12-11",
+      "valor": 10
+    },
     {
       "nome": "Guilherme da Conceicao",
       "data": "2026-12-06",
