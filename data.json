@@ -1,7 +1,7 @@
 {
   "meta": 11000,
   "prazo": "2027-02-11",
-  "atualizado": "2026-12-13",
+  "atualizado": "2026-12-17",
   "custos": [
     {
       "nome": "Viagem",
@@ -21,6 +21,16 @@
     }
   ],
   "apoiadores": [
+    {
+      "nome": "Poz tammy",
+      "data": "2026-12-17",
+      "valor": 2.5
+    },
+    {
+      "nome": "Noxopoker",
+      "data": "2026-12-17",
+      "valor": 25
+    },
     {
       "nome": "ToMaCHOk",
       "data": "2026-12-12",
